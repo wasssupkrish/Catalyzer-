@@ -594,6 +594,13 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: var(--shadow-sm);
 }
 
+.leadership-badge.founder-badge {
+  background: var(--cats-gradient);
+  color: #0A0E17;
+  font-weight: 800;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
 /* Filter Controls */
 .filter-bar {
   display: flex;

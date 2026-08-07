@@ -1,5 +1,5 @@
 /* 
-   CATALYZER+ Diagnostic Questionnaire & CATS Scholarship Engine
+   CATALYZER+ Diagnostic Questionnaire & CSAT Scholarship Engine
 */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -106,7 +106,7 @@ function initQuestionnaireEngine() {
 
     if (nextBtn) {
       nextBtn.innerHTML = currentStep === totalSteps 
-        ? `Generate Assessment & CATS Scholarship <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>`
+        ? `Generate Assessment & CSAT Scholarship <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>`
         : `Continue Next Step <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>`;
     }
   }
@@ -136,7 +136,7 @@ function initQuestionnaireEngine() {
 }
 
 function submitQuestionnaire() {
-  // Calculate CATS Scholarship percentage (Up to 90%)
+  // Calculate CSAT Scholarship percentage (Up to 90%)
   const totalSubScore = Object.values(questionnaireState.subjectScores).reduce((a, b) => a + b, 0) / 4;
   let catsScholarshipPercent = 40;
 
@@ -178,6 +178,6 @@ function renderResultsEngine() {
   if (nameElem) nameElem.textContent = data.studentInfo.name;
   if (classElem) classElem.textContent = `${data.studentClass} • ${data.targetGoal}`;
   if (scoreElem) scoreElem.textContent = `${data.overallScore}%`;
-  if (scholarshipElem) scholarshipElem.textContent = `Eligible for Up to ${data.scholarshipPercent}% Scholarship via CATS`;
+  if (scholarshipElem) scholarshipElem.textContent = `Eligible for Up to ${data.scholarshipPercent}% Scholarship via CSAT`;
   if (recommendedCourseElem) recommendedCourseElem.textContent = `Recommended Program: ${data.targetGoal} Target Achievers Batch`;
 }
