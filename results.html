@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Assessment Report & CATS Scholarship Waiver | Catalyzer+</title>
+  <meta name="description" content="View your personalized academic assessment report, recommended Catalyzer+ batch, and up to 90% CATS scholarship eligibility.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo-brand">
+        <div class="logo-mark"><img src="images/logo.png" alt="Catalyzer+ Logo"></div>
+        <div class="logo-text">
+          <span class="logo-title">CATALYZER<span>+</span></span>
+          <span class="logo-subtitle">AN INITIATIVE OF SKPD GROUP</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="questionnaire.html" class="nav-link">Diagnostic Questionnaire</a></li>
+        <li><a href="courses.html" class="nav-link">Courses & CATS</a></li>
+        <li><a href="faculty.html" class="nav-link">Elite Catalyzers</a></li>
+        <li><a href="contact.html" class="nav-link">Contact & Campus</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button onclick="window.print()" class="btn btn-outline btn-sm">
+          🖨️ Print / Save Report
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Assessment Report Main Section -->
+  <section style="padding: 3rem 0 5rem;" id="resultsContainer">
+    <div class="container" style="max-width: 900px;">
+      
+      <!-- Top Score Header Card -->
+      <div class="card-glass hero-widget" style="padding: 3rem; text-align: center; margin-bottom: 2.5rem;">
+        <span class="widget-badge" style="margin-bottom: 1rem; display: inline-block;">OFFICIAL DIAGNOSTIC REPORT</span>
+        
+        <h1 style="font-size: 2.4rem; color: #FFF; margin-bottom: 0.5rem;">
+          Assessment Summary for <span id="resStudentName" class="cats-highlight">Student</span>
+        </h1>
+        <p id="resStudentClass" style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2rem;">
+          Class XI • NEET Medical Goal
+        </p>
+
+        <!-- Scholarship Highlight Banner -->
+        <div style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.2) 0%, rgba(166, 28, 43, 0.3) 100%); border: 2px solid var(--cats-gold); border-radius: var(--radius-lg); padding: 1.8rem; margin: 1.5rem 0;">
+          <span style="color: var(--cats-gold); font-size: 0.9rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">CATS SCHOLARSHIP ELIGIBILITY</span>
+          <h2 id="resScholarshipBadge" style="font-size: 2rem; color: #FFF; margin: 0.4rem 0;">
+            Eligible for Up to 90% Scholarship via CATS
+          </h2>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">
+            Based on your diagnostic score breakdown of <strong id="resScorePercent" style="color: var(--secondary);">85%</strong>. Register for the upcoming offline CATS exam at Hanuman Nagar Kankarbagh campus to lock in your discount.
+          </p>
+        </div>
+
+        <h3 id="resCourseTitle" style="font-size: 1.4rem; color: var(--secondary); margin-top: 1.5rem;">
+          Recommended Program: NEET Target Achievers Batch 2025-26
+        </h3>
+      </div>
+
+      <!-- Matched Faculty Mentors (with Teacher Photo Placeholders) -->
+      <div style="margin-bottom: 3rem;">
+        <div class="section-header" style="text-align: left; margin-bottom: 1.5rem;">
+          <span class="section-subtitle">YOUR MATCHED FACULTY MENTORS</span>
+          <h2 style="font-size: 1.8rem; color: #FFF;">Learn From Catalyzer+ Master Educators</h2>
+        </div>
+
+        <div class="faculty-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+          <!-- Mentor 1 -->
+          <div class="card-glass faculty-card">
+            <div class="teacher-photo-frame" data-teacher-id="deepak_kumar">
+              <svg class="teacher-placeholder-svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+              </svg>
+              <div class="teacher-photo-label">[ Photo: Er. Deepak Kumar ]</div>
+              <div class="photo-upload-overlay">
+                <span>Click to Upload Photo</span>
+              </div>
+            </div>
+            <h3 class="faculty-name">ER. DEEPAK KUMAR</h3>
+            <div class="faculty-role">Director & Physics Catalyzer</div>
+            <div class="faculty-exp">⭐ 13+ Years Exp</div>
+          </div>
+
+          <!-- Mentor 2 -->
+          <div class="card-glass faculty-card">
+            <div class="teacher-photo-frame" data-teacher-id="randhir_kumar">
+              <svg class="teacher-placeholder-svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+              </svg>
+              <div class="teacher-photo-label">[ Photo: Randhir Kumar ]</div>
+              <div class="photo-upload-overlay">
+                <span>Click to Upload Photo</span>
+              </div>
+            </div>
+            <h3 class="faculty-name">RANDHIR KUMAR</h3>
+            <div class="faculty-role">Chemistry Catalyzer</div>
+            <div class="faculty-exp">⭐ 10+ Years Exp</div>
+          </div>
+
+          <!-- Mentor 3 -->
+          <div class="card-glass faculty-card">
+            <div class="teacher-photo-frame" data-teacher-id="deepak_ranjan">
+              <svg class="teacher-placeholder-svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+              </svg>
+              <div class="teacher-photo-label">[ Photo: Deepak Ranjan ]</div>
+              <div class="photo-upload-overlay">
+                <span>Click to Upload Photo</span>
+              </div>
+            </div>
+            <h3 class="faculty-name">DEEPAK RANJAN</h3>
+            <div class="faculty-role">Biology Catalyzer</div>
+            <div class="faculty-exp">⭐ 7+ Years Exp</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Card -->
+      <div class="card-glass" style="padding: 2.5rem; text-align: center; border-color: var(--border-active);">
+        <h3 style="font-size: 1.6rem; color: #FFF; margin-bottom: 0.8rem;">Ready to Claim Your Scholarship & Book Demo Class?</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1.8rem; max-width: 650px; margin-left: auto; margin-right: auto;">
+          Visit our Patna Campus at Maa Ambika Palace, Hanuman Nagar Kankarbagh or speak directly with our counselor to confirm your batch seat.
+        </p>
+
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="tel:9430920028" class="btn btn-primary btn-lg">
+            📞 Call Counselor: 9430920028
+          </a>
+          <a href="contact.html" class="btn btn-cats btn-lg">
+            Book Campus Visit & CATS Ticket
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        © 2026 Catalyzer+ (SKPD Group). All rights reserved. Maa Ambika Palace 1st Floor, Hanuman Nagar Kankarbagh Patna.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/questionnaire.js"></script>
+</body>
+</html>

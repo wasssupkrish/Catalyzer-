@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnostic Questionnaire & CATS Scholarship Test | Catalyzer+</title>
+  <meta name="description" content="Take the official Catalyzer+ Academic Diagnostic Questionnaire to evaluate stream alignment, calculate CATS scholarship eligibility up to 90%, and receive a personalized study roadmap.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement">
+    <span>🏆 Complete this 2-minute diagnostic to unlock up to <strong>90% CATS Scholarship</strong></span>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo-brand">
+        <div class="logo-mark"><img src="images/logo.png" alt="Catalyzer+ Logo"></div>
+        <div class="logo-text">
+          <span class="logo-title">CATALYZER<span>+</span></span>
+          <span class="logo-subtitle">AN INITIATIVE OF SKPD GROUP</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="questionnaire.html" class="nav-link active">Diagnostic Questionnaire</a></li>
+        <li><a href="courses.html" class="nav-link">Courses & CATS</a></li>
+        <li><a href="faculty.html" class="nav-link">Elite Catalyzers</a></li>
+        <li><a href="contact.html" class="nav-link">Contact & Campus</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="courses.html#cats" class="cats-badge-nav">CATS 90% Scholarship</a>
+        <button class="mobile-toggle">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav-drawer">
+    <div class="mobile-nav-header">
+      <div class="logo-brand">
+        <div class="logo-mark"><img src="images/logo.png" alt="Catalyzer+ Logo"></div>
+        <span class="logo-title">CATALYZER<span>+</span></span>
+      </div>
+      <button class="mobile-drawer-close btn-outline btn-sm">✕</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="questionnaire.html">Diagnostic Questionnaire</a></li>
+      <li><a href="courses.html">Courses & CATS</a></li>
+      <li><a href="faculty.html">Elite Catalyzers</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </div>
+
+  <!-- Questionnaire Main Section -->
+  <section style="padding: 3rem 0 5rem;">
+    <div class="container questionnaire-container">
+      
+      <!-- Progress Bar Header -->
+      <div class="progress-header">
+        <div class="progress-info">
+          <span style="color: var(--secondary); font-weight: 700;">ACADEMIC DIAGNOSTIC & CATS EVALUATION</span>
+          <span id="stepIndicatorText" style="color: var(--text-muted);">Step 1 of 5</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" style="width: 20%;"></div>
+        </div>
+      </div>
+
+      <div class="card-glass hero-widget" style="padding: 2.5rem;" id="questionnaireForm">
+        
+        <!-- STEP 1: Class Selection -->
+        <div class="q-step active" data-step="1">
+          <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem; color: #FFF;">Select Your Current Class</h2>
+          <p style="color: var(--text-muted); margin-bottom: 2rem;">This helps us customize the diagnostic questions for your academic level.</p>
+
+          <div class="q-options-grid">
+            <div class="q-option-card" data-group="class" data-value="Class XI">
+              <span class="q-option-title">Class 11th</span>
+              <span class="q-option-desc">Starting 2-Year Target Batch for NEET/JEE</span>
+            </div>
+            <div class="q-option-card" data-group="class" data-value="Class XII">
+              <span class="q-option-title">Class 12th</span>
+              <span class="q-option-desc">1-Year Target & Board Excellence</span>
+            </div>
+            <div class="q-option-card" data-group="class" data-value="Class X">
+              <span class="q-option-title">Class 10th</span>
+              <span class="q-option-desc">Pre-Foundation & NTSE/Olympiad</span>
+            </div>
+            <div class="q-option-card" data-group="class" data-value="Class IX">
+              <span class="q-option-title">Class 9th</span>
+              <span class="q-option-desc">Early Foundation Concept Building</span>
+            </div>
+            <div class="q-option-card" data-group="class" data-value="Class VI-VIII">
+              <span class="q-option-title">Class 6th - 8th</span>
+              <span class="q-option-desc">Pre-Nurture Academic Grooming</span>
+            </div>
+            <div class="q-option-card" data-group="class" data-value="12th Pass / Dropper">
+              <span class="q-option-title">12th Pass / Dropper</span>
+              <span class="q-option-desc">Intensive 1-Year Repeaters Batch</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2: Goal Focus -->
+        <div class="q-step" data-step="2">
+          <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem; color: #FFF;">What is Your Primary Goal?</h2>
+          <p style="color: var(--text-muted); margin-bottom: 2rem;">Select the competitive exam or goal you want to excel in.</p>
+
+          <div class="q-options-grid">
+            <div class="q-option-card" data-group="goal" data-value="NEET Medical">
+              <span class="q-option-title">NEET (For Medical)</span>
+              <span class="q-option-desc">Targeting MBBS/BDS Seats in Top Medical Colleges</span>
+            </div>
+            <div class="q-option-card" data-group="goal" data-value="JEE Engineering">
+              <span class="q-option-title">JEE (For Engineering)</span>
+              <span class="q-option-desc">Targeting IITs, NITs, and Top Engineering Institutes</span>
+            </div>
+            <div class="q-option-card" data-group="goal" data-value="Foundation Class XI & XII">
+              <span class="q-option-title">Foundation (Class XI & XII)</span>
+              <span class="q-option-desc">Balanced Board Exams + Competitive Foundation</span>
+            </div>
+            <div class="q-option-card" data-group="goal" data-value="Pre-Foundation Class IX & X">
+              <span class="q-option-title">Pre-Foundation (Class IX & X)</span>
+              <span class="q-option-desc">Strengthening Science & Maths Fundamentals</span>
+            </div>
+            <div class="q-option-card" data-group="goal" data-value="Early Foundation Class VI - VIII">
+              <span class="q-option-title">Early Foundation (Class VI - VIII)</span>
+              <span class="q-option-desc">Analytical Thinking & Olympiad Foundation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Subject Confidence Assessment -->
+        <div class="q-step" data-step="3">
+          <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem; color: #FFF;">Evaluate Your Current Subject Confidence</h2>
+          <p style="color: var(--text-muted); margin-bottom: 2rem;">Slide to indicate your self-assessed strength in each subject area (0% to 100%).</p>
+
+          <div class="range-group">
+            <div class="range-label">
+              <span>Physics</span>
+              <span id="phyVal" style="color: var(--secondary); font-weight: 700;">70%</span>
+            </div>
+            <input type="range" min="20" max="100" value="70" class="custom-slider" data-output="phyVal" data-subject="physics">
+          </div>
+
+          <div class="range-group">
+            <div class="range-label">
+              <span>Chemistry</span>
+              <span id="chemVal" style="color: var(--secondary); font-weight: 700;">70%</span>
+            </div>
+            <input type="range" min="20" max="100" value="70" class="custom-slider" data-output="chemVal" data-subject="chemistry">
+          </div>
+
+          <div class="range-group">
+            <div class="range-label">
+              <span>Mathematics</span>
+              <span id="mathVal" style="color: var(--secondary); font-weight: 700;">70%</span>
+            </div>
+            <input type="range" min="20" max="100" value="70" class="custom-slider" data-output="mathVal" data-subject="maths">
+          </div>
+
+          <div class="range-group">
+            <div class="range-label">
+              <span>Biology / Science</span>
+              <span id="bioVal" style="color: var(--secondary); font-weight: 700;">70%</span>
+            </div>
+            <input type="range" min="20" max="100" value="70" class="custom-slider" data-output="bioVal" data-subject="biology">
+          </div>
+        </div>
+
+        <!-- STEP 4: Learning Preference & CATS Intent -->
+        <div class="q-step" data-step="4">
+          <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem; color: #FFF;">Learning Support Requirements</h2>
+          <p style="color: var(--text-muted); margin-bottom: 2rem;">What areas do you want Catalyzer+ faculty to focus on for you?</p>
+
+          <div class="q-options-grid">
+            <div class="q-option-card" data-group="need" data-value="Concept Building">
+              <span class="q-option-title">Deep Concept Clarity</span>
+              <span class="q-option-desc">Step-by-step understanding from fundamentals</span>
+            </div>
+            <div class="q-option-card" data-group="need" data-value="Speed & Accuracy">
+              <span class="q-option-title">Speed & Problem Solving</span>
+              <span class="q-option-desc">Shortcut techniques for competitive exam timing</span>
+            </div>
+            <div class="q-option-card" data-group="need" data-value="Doubt Clearing">
+              <span class="q-option-title">Personal Doubt Mentorship</span>
+              <span class="q-option-desc">1-on-1 doubt sessions with subject catalyzers</span>
+            </div>
+            <div class="q-option-card" data-group="need" data-value="CATS Scholarship">
+              <span class="q-option-title">CATS Scholarship Exam</span>
+              <span class="q-option-desc">Maximum tuition fee waiver up to 90%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 5: Student Details & Report Generation -->
+        <div class="q-step" data-step="5">
+          <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem; color: #FFF;">Almost Done! Where Should We Send Your Assessment?</h2>
+          <p style="color: var(--text-muted); margin-bottom: 2rem;">Enter your contact details to calculate your CATS Scholarship eligibility score.</p>
+
+          <div class="form-group">
+            <label class="form-label" for="studentName">Student Full Name *</label>
+            <input type="text" id="studentName" class="form-control" placeholder="e.g. Rahul Sharma" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="studentPhone">Mobile Number (WhatsApp) *</label>
+            <input type="tel" id="studentPhone" class="form-control" placeholder="e.g. 9876543210" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="studentEmail">Email Address (Optional)</label>
+            <input type="email" id="studentEmail" class="form-control" placeholder="e.g. student@gmail.com">
+          </div>
+        </div>
+
+        <!-- Navigation Actions -->
+        <div style="display: flex; justify-content: space-between; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-light);">
+          <button id="prevStepBtn" class="btn btn-outline" style="visibility: hidden;">
+            ← Previous
+          </button>
+
+          <button id="nextStepBtn" class="btn btn-primary">
+            Continue Next Step
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        © 2026 Catalyzer+ (SKPD Group). All rights reserved. Maa Ambika Palace 1st Floor, Hanuman Nagar Kankarbagh Patna.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/questionnaire.js"></script>
+</body>
+</html>
